@@ -7,3 +7,5 @@
 // import './task-6'
 // import './task-7'
 import './task-8'
+
+// test GitLens
